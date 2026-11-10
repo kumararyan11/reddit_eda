@@ -1,0 +1,5 @@
+segment,authors,posts,avg_score,avg_ratio,mod_removal_rate,pct_of_posts
+High-impact,134,1423,57.025,0.711,0.0,11.9
+Low-quality,133,1389,6.276,0.445,0.368,11.6
+Occasional,1165,1703,28.0,0.662,0.036,14.2
+Regular,978,7485,25.142,0.67,0.023,62.4
