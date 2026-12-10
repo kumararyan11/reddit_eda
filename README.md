@@ -1,4 +1,4 @@
-# Exploratory Data Analysis of Reddit Posts using Python and SQL!!
+# Exploratory Data Analysis of Reddit Posts using Python and SQL
 
 EDA on 12,000 Reddit posts with **Pandas + SQL (SQLite)** to find why posts get deleted,
 detect low-quality contributors, and study how post variables correlate.
